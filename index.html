@@ -93,43 +93,60 @@
           data-bs-dismiss="offcanvas"
         ></button>
       </div>
+
       <div class="offcanvas-body d-flex flex-column gap-3 pt-4">
-        <a href="#about" class="nav-link-item fs-5" data-bs-dismiss="offcanvas"
-          >About me</a
+        <a
+          href="#about"
+          class="nav-link-item fs-5"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#mobileMenu"
         >
+          About me
+        </a>
+
         <a
           href="#experiences"
           class="nav-link-item fs-5"
-          data-bs-dismiss="offcanvas"
-          >Experiences</a
+          data-bs-toggle="offcanvas"
+          data-bs-target="#mobileMenu"
         >
+          Experiences
+        </a>
+
         <a
           href="#projects"
           class="nav-link-item fs-5"
-          data-bs-dismiss="offcanvas"
-          >Projects</a
+          data-bs-toggle="offcanvas"
+          data-bs-target="#mobileMenu"
         >
+          Projects
+        </a>
+
         <a
           href="#contact"
           class="nav-link-item fs-5"
-          data-bs-dismiss="offcanvas"
-          >Contact</a
+          data-bs-toggle="offcanvas"
+          data-bs-target="#mobileMenu"
         >
+          Contact
+        </a>
+
         <div class="d-flex gap-3 mt-auto pt-4 border-top nav-social">
           <a
             href="https://www.linkedin.com/in/mehrnoosh-z-929913192/"
             target="_blank"
-            ><i class="bi bi-linkedin fs-5"></i
-          ></a>
-          <a href="https://github.com/mehrnooshzm" target="_blank"
-            ><i class="bi bi-github fs-5"></i
-          ></a>
-          <a href="https://wa.me/14039923557" target="_blank"
-            ><i class="bi bi-whatsapp fs-5"></i
-          ></a>
-          <a href="https://t.me/mehrnoosh_zmousavi" target="_blank"
-            ><i class="bi bi-telegram fs-5"></i
-          ></a>
+          >
+            <i class="bi bi-linkedin fs-5"></i>
+          </a>
+          <a href="https://github.com/mehrnooshzm" target="_blank">
+            <i class="bi bi-github fs-5"></i>
+          </a>
+          <a href="https://wa.me/14039923557" target="_blank">
+            <i class="bi bi-whatsapp fs-5"></i>
+          </a>
+          <a href="https://t.me/mehrnoosh_zmousavi" target="_blank">
+            <i class="bi bi-telegram fs-5"></i>
+          </a>
         </div>
       </div>
     </div>
@@ -170,9 +187,9 @@
                     >Frontend Developer&nbsp;</strong
                   >
                   with&nbsp;
-                  <strong class="grad-text-mint">+5 years of experience</strong
-                  >, passionate about crafting exceptional digital experiences.
-                  I transform ideas into elegant, scalable solutions.
+                  <strong class="grad-text-mint"> years of experience</strong>,
+                  passionate about crafting exceptional digital experiences. I
+                  transform ideas into elegant, scalable solutions.
                 </p>
                 <div
                   class="d-flex flex-wrap gap-3 mt-4 justify-content-center justify-content-md-start"
@@ -662,15 +679,11 @@
                     placeholder="Tell me about your project..."
                   ></textarea>
                 </div>
-                <div
-                  id="form-success"
-                  class="form-success mb-2"
-                  style="display: none"
-                >
-                  ✅ Your message was sent successfully!
-                </div>
+
                 <div class="text-center">
-                  <button type="submit" class="btn-submit px-5">Submit</button>
+                  <button type="submit" class="btn-submit px-5" disabled>
+                    Submit
+                  </button>
                 </div>
               </form>
             </div>
@@ -683,9 +696,7 @@
         class="d-flex flex-wrap justify-content-between align-items-center gap-3 py-2"
       >
         <span class="footer-copy">©2026</span>
-        <a href="#about"
-          ><img src="images/logo.jpg" height="28" alt="logo"
-        /></a>
+
         <div class="footer-social">
           <a
             href="https://www.linkedin.com/in/mehrnoosh-z-929913192/"
